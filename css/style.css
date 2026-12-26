@@ -1,0 +1,137 @@
+/* ===================== RESET & VARIABEL ===================== */
+:root {
+  --bg: #0f172a;
+  --bg-soft: #1e293b;
+  --card: #ffffff;
+  --text: #1e293b;
+  --text-soft: #64748b;
+  --primary: #16a34a;
+  --primary-dark: #15803d;
+  --accent: #0ea5e9;
+  --border: #e2e8f0;
+  --shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 8px 24px rgba(15, 23, 42, 0.06);
+  --radius: 16px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #f1f5f9;
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===================== HEADER ===================== */
+.header {
+  background: linear-gradient(120deg, #15803d 0%, #16a34a 55%, #0ea5e9 160%);
+  color: #fff;
+  padding: 32px 0;
+  box-shadow: var(--shadow);
+}
+.header__brand { display: flex; align-items: center; gap: 18px; }
+.header__icon {
+  font-size: 2.4rem;
+  background: rgba(255, 255, 255, 0.18);
+  width: 64px; height: 64px;
+  display: grid; place-items: center;
+  border-radius: 18px;
+  flex-shrink: 0;
+}
+.header__title { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.02em; }
+.header__subtitle { font-size: 0.95rem; opacity: 0.92; margin-top: 4px; }
+
+/* ===================== KARTU STATISTIK ===================== */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 28px 0;
+}
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--primary);
+}
+.stat-card__label { font-size: 0.8rem; color: var(--text-soft); font-weight: 500; }
+.stat-card__value {
+  font-size: 1.9rem; font-weight: 700; color: var(--primary-dark);
+  margin: 6px 0 2px; letter-spacing: -0.02em;
+}
+.stat-card__note { font-size: 0.75rem; color: var(--text-soft); }
+
+/* ===================== GRID CHART ===================== */
+.charts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-bottom: 40px;
+}
+.chart-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+.chart-card--wide { grid-column: span 2; }
+.chart-card__title { font-size: 1.1rem; font-weight: 600; letter-spacing: -0.01em; }
+.chart-card__desc { font-size: 0.85rem; color: var(--text-soft); margin: 4px 0 16px; }
+.chart-card__canvas {
+  position: relative;
+  flex: 1;
+  min-height: 300px;
+}
+.chart-card__canvas canvas { max-width: 100%; }
+
+/* Kartu insight */
+.chart-card--insight { background: linear-gradient(160deg, #ecfdf5, #f0f9ff); }
+.insight-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 6px; }
+.insight-list li {
+  font-size: 0.9rem; color: var(--text);
+  padding-left: 26px; position: relative;
+}
+.insight-list li::before {
+  content: "✓";
+  position: absolute; left: 0; top: 0;
+  color: var(--primary); font-weight: 700;
+}
+
+/* ===================== FOOTER ===================== */
+.footer {
+  background: var(--bg);
+  color: #94a3b8;
+  padding: 24px 0;
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+/* ===================== RESPONSIF ===================== */
+@media (max-width: 900px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .header { padding: 24px 0; }
+  .header__title { font-size: 1.25rem; }
+  .header__icon { width: 52px; height: 52px; font-size: 1.9rem; }
+  .charts { grid-template-columns: 1fr; }
+  .chart-card--wide { grid-column: span 1; }
+  .chart-card__canvas { min-height: 260px; }
+}
+@media (max-width: 440px) {
+  .stats { grid-template-columns: 1fr; }
+  .stat-card__value { font-size: 1.6rem; }
+}

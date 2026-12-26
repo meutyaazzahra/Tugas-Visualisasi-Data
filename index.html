@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dashboard visualisasi data energi terbarukan (EBT) Indonesia menggunakan Chart.js." />
+  <title>Dashboard Energi Terbarukan Indonesia</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Chart.js (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===================== HEADER ===================== -->
+  <header class="header">
+    <div class="container">
+      <div class="header__brand">
+        <span class="header__icon" aria-hidden="true">⚡</span>
+        <div>
+          <h1 class="header__title">Dashboard Energi Terbarukan Indonesia</h1>
+          <p class="header__subtitle">
+            Analisis kapasitas pembangkit Energi Baru Terbarukan (EBT) &middot; Tahun 2018–2023
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ===================== KARTU STATISTIK ===================== -->
+    <section class="stats" aria-label="Ringkasan statistik">
+      <article class="stat-card">
+        <p class="stat-card__label">Total Kapasitas EBT (2023)</p>
+        <p class="stat-card__value" id="stat-total">—</p>
+        <p class="stat-card__note">Megawatt (MW)</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-card__label">Sumber Terbesar</p>
+        <p class="stat-card__value" id="stat-jenis">—</p>
+        <p class="stat-card__note">Dari 5 jenis EBT</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-card__label">Pangsa EBT Nasional</p>
+        <p class="stat-card__value" id="stat-pangsa">—</p>
+        <p class="stat-card__note">Dari total kapasitas pembangkit</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-card__label">Pertumbuhan 2018→2023</p>
+        <p class="stat-card__value" id="stat-tumbuh">—</p>
+        <p class="stat-card__note">Kenaikan kapasitas EBT</p>
+      </article>
+    </section>
+
+    <!-- ===================== GRID CHART ===================== -->
+    <section class="charts">
+      <!-- BAR CHART -->
+      <article class="chart-card chart-card--wide">
+        <h2 class="chart-card__title">Kapasitas Terpasang EBT per Jenis (2023)</h2>
+        <p class="chart-card__desc">Perbandingan kapasitas antar sumber energi terbarukan dalam Megawatt.</p>
+        <div class="chart-card__canvas">
+          <canvas id="barChart" role="img" aria-label="Diagram batang kapasitas EBT per jenis"></canvas>
+        </div>
+      </article>
+
+      <!-- LINE CHART -->
+      <article class="chart-card chart-card--wide">
+        <h2 class="chart-card__title">Tren Total Kapasitas EBT Nasional</h2>
+        <p class="chart-card__desc">Perubahan total kapasitas terpasang EBT dari tahun ke tahun (2018–2023).</p>
+        <div class="chart-card__canvas">
+          <canvas id="lineChart" role="img" aria-label="Diagram garis tren kapasitas EBT"></canvas>
+        </div>
+      </article>
+
+      <!-- PIE CHART -->
+      <article class="chart-card">
+        <h2 class="chart-card__title">Komposisi Kapasitas Pembangkit (2023)</h2>
+        <p class="chart-card__desc">Proporsi energi fosil dibanding energi terbarukan dari total kapasitas nasional.</p>
+        <div class="chart-card__canvas">
+          <canvas id="pieChart" role="img" aria-label="Diagram lingkaran komposisi kapasitas pembangkit"></canvas>
+        </div>
+      </article>
+
+      <!-- KETERANGAN / INSIGHT -->
+      <article class="chart-card chart-card--insight">
+        <h2 class="chart-card__title">Insight Utama</h2>
+        <ul class="insight-list">
+          <li><strong>Hidro mendominasi:</strong> energi air menyumbang porsi terbesar kapasitas EBT nasional.</li>
+          <li><strong>Pertumbuhan lambat:</strong> total EBT naik dari ±9,4 GW (2018) menjadi ±13,3 GW (2023).</li>
+          <li><strong>Masih minoritas:</strong> EBT baru sekitar 14% dari total kapasitas pembangkit; sisanya fosil.</li>
+          <li><strong>Surya tumbuh cepat</strong> namun kapasitas absolutnya masih paling kecil kedua setelah angin.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>
+        Sumber data: IRENA (Renewable Energy Statistics 2023), Kementerian ESDM, &amp; Ember.
+        Dibuat dengan HTML, CSS, JavaScript, dan Chart.js.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
