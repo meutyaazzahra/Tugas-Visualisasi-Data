@@ -4,7 +4,7 @@ Dashboard visualisasi data berbasis web yang menampilkan perkembangan dan kompos
 kapasitas pembangkit **Energi Baru Terbarukan (EBT)** di Indonesia, dibuat dengan
 **HTML, CSS, JavaScript, dan Chart.js**.
 
-🔗 **Live demo (Vercel):** _<!-- GANTI dengan URL Vercel Anda setelah deploy, contoh: https://dashboard-ebt.vercel.app -->_
+🔗 **Live demo (Vercel):** https://tugas-visualisasi-data.vercel.app/
 
 ---
 
