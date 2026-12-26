@@ -100,8 +100,6 @@ Langkah lengkap ada pada panduan terpisah saat proyek diserahkan.
 
 ##  Screenshot
 
-_<!-- Tambahkan screenshot tampilan dashboard di sini setelah berjalan -->_
+<img width="959" height="472" alt="Screenshot 2026-12-26 145131" src="https://github.com/user-attachments/assets/1eaf9f27-5566-43d4-80dc-f0925fee72ab" />
 
----
-
-_Dibuat untuk tugas Visualisasi Data._
+<img width="959" height="470" alt="Screenshot 2026-12-26 145203" src="https://github.com/user-attachments/assets/c5200db4-0bc3-4f14-893f-0b092435e753" />
