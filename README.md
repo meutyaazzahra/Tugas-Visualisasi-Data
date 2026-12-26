@@ -1,4 +1,4 @@
-# ⚡ Dashboard Energi Terbarukan Indonesia
+#  Dashboard Energi Terbarukan Indonesia
 
 Dashboard visualisasi data berbasis web yang menampilkan perkembangan dan komposisi
 kapasitas pembangkit **Energi Baru Terbarukan (EBT)** di Indonesia, dibuat dengan
@@ -8,7 +8,7 @@ kapasitas pembangkit **Energi Baru Terbarukan (EBT)** di Indonesia, dibuat denga
 
 ---
 
-## 🎯 Judul & Tujuan Dashboard
+## Judul & Tujuan Dashboard
 
 **Judul:** Dashboard Energi Terbarukan Indonesia (2018–2023)
 
@@ -20,7 +20,7 @@ secara ringkas dan mudah dipahami, sehingga pembaca dapat melihat:
 
 ---
 
-## 📊 Sumber & Deskripsi Dataset
+## Sumber & Deskripsi Dataset
 
 Data dikompilasi dari sumber terbuka/resmi:
 
@@ -38,7 +38,7 @@ kapasitas EBT 2018–2023, dan perbandingan kapasitas energi fosil vs terbarukan
 
 ---
 
-## 📈 Penjelasan Masing-masing Visualisasi
+## Penjelasan Masing-masing Visualisasi
 
 | Chart | Jenis | Yang ditampilkan |
 |-------|-------|------------------|
@@ -51,7 +51,7 @@ konsisten agar informasi mudah dibaca.
 
 ---
 
-## 🛠️ Teknologi
+## Teknologi
 
 - **HTML5** — struktur halaman
 - **CSS3** — layout grid responsif (desktop & mobile)
@@ -60,22 +60,22 @@ konsisten agar informasi mudah dibaca.
 
 ---
 
-## 📂 Struktur Proyek
+## Struktur Proyek
 
 ```
 .
-├── index.html        # Halaman dashboard
+├── index.html        
 ├── css/
-│   └── style.css     # Gaya & layout responsif
+│   └── style.css     
 ├── js/
-│   ├── data.js       # Dataset (dapat diganti/diperbarui)
-│   └── main.js       # Render kartu statistik & chart
+│   ├── data.js       
+│   └── main.js       
 └── README.md
 ```
 
 ---
 
-## ▶️ Menjalankan Secara Lokal
+## Menjalankan Secara Lokal
 
 Cukup buka `index.html` di browser. Atau jalankan server statis sederhana:
 
@@ -87,7 +87,7 @@ python -m http.server 8000
 
 ---
 
-## 🚀 Deployment (GitHub + Vercel)
+## Deployment (GitHub + Vercel)
 
 1. Push source code ke repository GitHub.
 2. Masuk ke [vercel.com](https://vercel.com) → **Add New → Project** → impor repository.
@@ -98,7 +98,7 @@ Langkah lengkap ada pada panduan terpisah saat proyek diserahkan.
 
 ---
 
-## 🖼️ Screenshot
+##  Screenshot
 
 _<!-- Tambahkan screenshot tampilan dashboard di sini setelah berjalan -->_
 
